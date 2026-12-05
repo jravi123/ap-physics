@@ -1,0 +1,1219 @@
+{
+  "version": 1,
+  "course": "AP Physics 1: Algebra-Based",
+  "source": "ap-physics-1-course-and-exam-description.pdf (College Board)",
+  "units": [
+    {
+      "name": "Unit 1: Kinematics",
+      "essentialKnowledge": [
+        {
+          "id": "1.1.A.1",
+          "description": "Scalars are quantities described by magnitude only; vectors are quantities described by both magnitude and direction."
+        },
+        {
+          "id": "1.1.A.2",
+          "description": "Vectors can be visually modeled as arrows with appropriate direction and lengths proportional to their magnitude."
+        },
+        {
+          "id": "1.1.A.3",
+          "description": "Distance and speed are examples of scalar quantities, while position, displacement, velocity, and acceleration are examples of vector quantities."
+        },
+        {
+          "id": "1.1.A.3.i",
+          "description": "Vectors are notated with an arrow above the symbol for that quantity. Relevant equation: v⃗ = v⃗₀ + a⃗t"
+        },
+        {
+          "id": "1.1.A.3.ii",
+          "description": "Vector notation is not required for vector components along an axis. In one dimension, the sign of the component completely describes the direction of that component. Derived equation: v_x = v_x0 + a_x t"
+        },
+        {
+          "id": "1.1.B.1",
+          "description": "When determining a vector sum in a given one-dimensional coordinate system, opposite directions are denoted by opposite signs."
+        },
+        {
+          "id": "1.2.A.1",
+          "description": "When using the object model, the size, shape, and internal configuration are ignored. The object may be treated as a single point with extensive properties such as mass and charge."
+        },
+        {
+          "id": "1.2.A.2",
+          "description": "Displacement is the change in an object’s position. Relevant equation: Δx = x − x₀"
+        },
+        {
+          "id": "1.2.B.1",
+          "description": "Averages of velocity and acceleration are calculated considering the initial and final states of an object over an interval of time."
+        },
+        {
+          "id": "1.2.B.2",
+          "description": "Average velocity is the displacement of an object divided by the interval of time in which that displacement occurs. Relevant equation: v⃗_avg = Δx⃗ / Δt"
+        },
+        {
+          "id": "1.2.B.3",
+          "description": "Average acceleration is the change in velocity divided by the interval of time in which that change in velocity occurs. Relevant equation: a⃗_avg = Δv⃗ / Δt"
+        },
+        {
+          "id": "1.2.B.4",
+          "description": "An object is accelerating if the magnitude and/or direction of the object’s velocity are changing."
+        },
+        {
+          "id": "1.2.B.5",
+          "description": "Calculating average velocity or average acceleration over a very small time interval yields a value that is very close to the instantaneous velocity or instantaneous acceleration."
+        },
+        {
+          "id": "1.3.A.1",
+          "description": "Motion can be represented by motion diagrams, figures, graphs, equations, and narrative descriptions."
+        },
+        {
+          "id": "1.3.A.2",
+          "description": "For constant acceleration, three kinematic equations can be used to describe instantaneous linear motion in one dimension: v_x = v_x0 + a_x t; x = x₀ + v_x0 t + (1/2)a_x t²; v_x² = v_x0² + 2a_x(x − x₀). Note: The equations above are written to indicate motion in the x-direction, but these equations can be used in any single dimension as appropriate."
+        },
+        {
+          "id": "1.3.A.3",
+          "description": "Near the surface of Earth, the vertical acceleration caused by the force of gravity is downward, constant, and has a measured value approximately equal to a_g = g ≈ 10 m/s²."
+        },
+        {
+          "id": "1.3.A.4",
+          "description": "Graphs of position, velocity, and acceleration as functions of time can be used to find the relationships between those quantities."
+        },
+        {
+          "id": "1.3.A.4.i",
+          "description": "An object’s instantaneous velocity is the rate of change of the object’s position, which is equal to the slope of a line tangent to a point on a graph of the object’s position as a function of time."
+        },
+        {
+          "id": "1.3.A.4.ii",
+          "description": "An object’s instantaneous acceleration is the rate of change of the object’s velocity, which is equal to the slope of a line tangent to a point on a graph of the object’s velocity as a function of time."
+        },
+        {
+          "id": "1.3.A.4.iii",
+          "description": "The displacement of an object during a time interval is equal to the area under the curve of a graph of the object’s velocity as a function of time (i.e., the area bounded by the function and the horizontal axis for the appropriate interval)."
+        },
+        {
+          "id": "1.3.A.4.iv",
+          "description": "The change in velocity of an object during a time interval is equal to the area under the curve of a graph of the acceleration of the object as a function of time."
+        },
+        {
+          "id": "1.4.B.1",
+          "description": "Measurements from a given reference frame may be converted to measurements from another reference frame."
+        },
+        {
+          "id": "1.4.B.2",
+          "description": "The observed velocity of an object results from the combination of the object’s velocity and the velocity of the observer’s reference frame."
+        },
+        {
+          "id": "1.4.B.2.i",
+          "description": "Combining the motion of an object and the motion of an observer in a given reference frame involves the addition or subtraction of vectors."
+        },
+        {
+          "id": "1.4.B.2.ii",
+          "description": "The acceleration of any object is the same as measured from all inertial reference frames."
+        },
+        {
+          "id": "1.4.A.1",
+          "description": "The choice of reference frame will determine the direction and magnitude of quantities measured by an observer in that reference frame."
+        },
+        {
+          "id": "1.5.A.1",
+          "description": "Vectors can be mathematically modeled as the resultant of two perpendicular components."
+        },
+        {
+          "id": "1.5.A.2",
+          "description": "Vectors can be resolved into components using a chosen coordinate system."
+        },
+        {
+          "id": "1.5.A.3",
+          "description": "Vectors can be resolved into perpendicular components using trigonometric functions and relationships. Relevant equations: sin θ = a / c; cos θ = b / c; tan θ = a / b; a² + b² = c²"
+        },
+        {
+          "id": "1.5.B.1",
+          "description": "Motion in two dimensions can be analyzed using one-dimensional kinematic relationships if the motion is separated into components."
+        },
+        {
+          "id": "1.5.B.2",
+          "description": "Projectile motion is a special case of two-dimensional motion that has zero acceleration in one dimension and constant, nonzero acceleration in the second dimension."
+        }
+      ]
+    },
+    {
+      "name": "Unit 2: Force and Translational Dynamics",
+      "essentialKnowledge": [
+        {
+          "id": "2.1.A.1",
+          "description": "System properties are determined by the interactions between objects within the system."
+        },
+        {
+          "id": "2.1.A.2",
+          "description": "If the properties or interactions of the constituent objects within a system are not important in modeling the behavior of the macroscopic system, the system can itself be treated as a single object."
+        },
+        {
+          "id": "2.1.A.3",
+          "description": "Systems may allow interactions between constituent parts of the system and the environment, which may result in the transfer of energy or mass."
+        },
+        {
+          "id": "2.1.A.4",
+          "description": "Individual objects within a chosen system may behave differently from each other as well as from the system as a whole."
+        },
+        {
+          "id": "2.1.A.5",
+          "description": "The internal structure of a system affects the analysis of that system."
+        },
+        {
+          "id": "2.1.A.6",
+          "description": "As variables external to a system are changed, the system’s substructure may change."
+        },
+        {
+          "id": "2.1.B.1",
+          "description": "For systems with symmetrical mass distributions, the center of mass is located on lines of symmetry."
+        },
+        {
+          "id": "2.1.B.2",
+          "description": "The location of a system’s center of mass along a given axis can be calculated using the equation x_cm = Σ(m_i x_i) / Σm_i."
+        },
+        {
+          "id": "2.1.B.3",
+          "description": "A system can be modeled as a singular object that is located at the system’s center of mass."
+        },
+        {
+          "id": "2.2.A.1",
+          "description": "Forces are vector quantities that describe the interactions between objects or systems."
+        },
+        {
+          "id": "2.2.A.1.i",
+          "description": "A force exerted on an object or system is always due to the interaction of that object with another object or system."
+        },
+        {
+          "id": "2.2.A.1.ii",
+          "description": "An object or system cannot exert a net force on itself."
+        },
+        {
+          "id": "2.2.A.2",
+          "description": "Contact forces describe the interaction of an object or system touching another object or system and are macroscopic effects of interatomic electric forces."
+        },
+        {
+          "id": "2.2.B.1",
+          "description": "Free-body diagrams are useful tools for visualizing forces being exerted on a single object or system and for determining the equations that represent a physical situation."
+        },
+        {
+          "id": "2.2.B.2",
+          "description": "The free-body diagram of an object or system shows each of the forces exerted on the object by the environment."
+        },
+        {
+          "id": "2.2.B.3",
+          "description": "Forces exerted on an object or system are represented as vectors originating from the representation of the center of mass, such as a dot. A system is treated as though all of its mass is located at the center of mass."
+        },
+        {
+          "id": "2.2.B.4",
+          "description": "A coordinate system with one axis parallel to the direction of acceleration of the object or system simplifies the translation from free-body diagram to algebraic representation. For example, in a free-body diagram of an object on an inclined plane, it is useful to set one axis parallel to the surface of the incline."
+        },
+        {
+          "id": "2.3.A.1",
+          "description": "Newton’s third law describes the interaction of two objects in terms of the paired forces that each exerts on the other: F⃗_(A on B) = −F⃗_(B on A)."
+        },
+        {
+          "id": "2.3.A.2",
+          "description": "Interactions between objects within a system (internal forces) do not influence the motion of a system’s center of mass."
+        },
+        {
+          "id": "2.3.A.3",
+          "description": "Tension is the macroscopic net result of forces that segments of a string, cable, chain, or similar system exert on each other in response to an external force."
+        },
+        {
+          "id": "2.3.A.3.i",
+          "description": "An ideal string has negligible mass and does not stretch when under tension."
+        },
+        {
+          "id": "2.3.A.3.ii",
+          "description": "The tension in an ideal string is the same at all points within the string."
+        },
+        {
+          "id": "2.3.A.3.iii",
+          "description": "In a string with nonnegligible mass, tension may not be the same at all points within the string."
+        },
+        {
+          "id": "2.3.A.3.iv",
+          "description": "An ideal pulley is a pulley that has negligible mass and rotates about an axle through its center of mass with negligible friction."
+        },
+        {
+          "id": "2.4.A.1",
+          "description": "The net force on a system is the vector sum of all forces exerted on the system."
+        },
+        {
+          "id": "2.4.A.2",
+          "description": "Translational equilibrium is a configuration of forces such that the net force exerted on a system is zero. Derived equation: ΣF⃗_i = 0"
+        },
+        {
+          "id": "2.4.A.3",
+          "description": "Newton’s first law states that if the net force exerted on a system is zero, the velocity of that system will remain constant."
+        },
+        {
+          "id": "2.4.A.4",
+          "description": "Forces may be balanced in one dimension but unbalanced in another. The system’s velocity will change only in the direction of the unbalanced force."
+        },
+        {
+          "id": "2.4.A.5",
+          "description": "An inertial reference frame is one from which an observer would verify Newton’s first law of motion."
+        },
+        {
+          "id": "2.5.A.1",
+          "description": "Unbalanced forces are a configuration of forces such that the net force exerted on a system is not equal to zero."
+        },
+        {
+          "id": "2.5.A.2",
+          "description": "Newton’s second law of motion states that the acceleration of a system’s center of mass has a magnitude proportional to the magnitude of the net force exerted on the system and is in the same direction as that net force. Relevant equation: a⃗_sys = ΣF⃗ / m_sys = F⃗_net / m_sys"
+        },
+        {
+          "id": "2.5.A.3",
+          "description": "The velocity of a system’s center of mass will only change if a nonzero net external force is exerted on that system."
+        },
+        {
+          "id": "2.6.A.1",
+          "description": "Newton’s law of universal gravitation describes the gravitational force between two objects or systems as directly proportional to each of their masses and inversely proportional to the square of the distance between the systems’ centers of mass. Relevant equation: |F⃗_g| = G m₁ m₂ / r²"
+        },
+        {
+          "id": "2.6.A.1.i",
+          "description": "The gravitational force is attractive."
+        },
+        {
+          "id": "2.6.A.1.ii",
+          "description": "The gravitational force is always exerted along the line connecting the centers of mass of the two interacting systems."
+        },
+        {
+          "id": "2.6.A.1.iii",
+          "description": "The gravitational force on a system can be considered to be exerted on the system’s center of mass."
+        },
+        {
+          "id": "2.6.A.2",
+          "description": "A field models the effects of a noncontact force exerted on an object at various positions in space."
+        },
+        {
+          "id": "2.6.A.2.i",
+          "description": "The magnitude of the gravitational field created by a system of mass M at a point in space is equal to the ratio of the gravitational force exerted by the system on a test object of mass m to the mass of the test object. Derived equation: |g⃗| = |F⃗_g| / m = G M / r²"
+        },
+        {
+          "id": "2.6.A.2.ii",
+          "description": "If the gravitational force is the only force exerted on an object, the observed acceleration of the object (in m/s2) is numerically equal to the magnitude of the gravitational field strength (in N/kg) at that location."
+        },
+        {
+          "id": "2.6.A.3",
+          "description": "The gravitational force exerted by an astronomical body on a relatively small nearby object is called weight. Derived equation: Weight = F_g = mg"
+        },
+        {
+          "id": "2.6.B.1",
+          "description": "If the gravitational force between two systems’ centers of mass has a negligible change as the relative position of the two systems changes, the gravitational force can be considered constant at all points between the initial and final positions of the systems."
+        },
+        {
+          "id": "2.6.B.2",
+          "description": "Near the surface of Earth, the strength of the gravitational field is g ≈ 10 N/kg."
+        },
+        {
+          "id": "2.6.C.1",
+          "description": "The magnitude of the apparent weight of a system is the magnitude of the normal force exerted on the system."
+        },
+        {
+          "id": "2.6.C.2",
+          "description": "If the system is accelerating, the apparent weight of the system is not equal to the magnitude of the gravitational force exerted on the system."
+        },
+        {
+          "id": "2.6.C.3",
+          "description": "A system appears weightless when there are no forces exerted on the system or when the force of gravity is the only force exerted on the system."
+        },
+        {
+          "id": "2.6.C.4",
+          "description": "The equivalence principle states that an observer in a noninertial reference frame is unable to distinguish between an object’s apparent weight and the gravitational force exerted on the object by a gravitational field."
+        },
+        {
+          "id": "2.6.D.1",
+          "description": "Objects have inertial mass, or inertia, a property that determines how much an object’s motion resists changes when interacting with another object."
+        },
+        {
+          "id": "2.6.D.2",
+          "description": "Gravitational mass is related to the force of attraction between two systems with mass."
+        },
+        {
+          "id": "2.6.D.3",
+          "description": "Inertial mass and gravitational mass have been experimentally verified to be equivalent."
+        },
+        {
+          "id": "2.7.A.1",
+          "description": "Kinetic friction occurs when two surfaces in contact move relative to each other."
+        },
+        {
+          "id": "2.7.A.1.i",
+          "description": "The kinetic friction force is exerted in a direction opposite to the motion of each surface relative to the other surface."
+        },
+        {
+          "id": "2.7.A.1.ii",
+          "description": "The force of friction between two surfaces does not depend on the size of the surface area of contact."
+        },
+        {
+          "id": "2.7.A.2",
+          "description": "The magnitude of the kinetic friction force exerted on an object is the product of the normal force the surface exerts on the object and the coefficient of kinetic friction. Relevant equation: |F⃗_(f,k)| = |μ_k F⃗_n|"
+        },
+        {
+          "id": "2.7.A.2.i",
+          "description": "The coefficient of kinetic friction depends on the material properties of the surfaces that are in contact."
+        },
+        {
+          "id": "2.7.A.2.ii",
+          "description": "Normal force is the perpendicular component of the force exerted on an object by the surface with which it is in contact; it is directed away from the surface."
+        },
+        {
+          "id": "2.7.B.1",
+          "description": "Static friction may occur between the contacting surfaces of two objects that are not moving relative to each other."
+        },
+        {
+          "id": "2.7.B.2",
+          "description": "Static friction adopts the value and direction required to prevent an object from slipping or sliding on a surface. Relevant equation: |F⃗_(f,s)| ≤ |μ_s F⃗_n|"
+        },
+        {
+          "id": "2.7.B.2.i",
+          "description": "Slipping and sliding refer to situations in which two surfaces are moving relative to each other."
+        },
+        {
+          "id": "2.7.B.2.ii",
+          "description": "There exists a maximum value for which static friction will prevent an object from slipping on a given surface. Derived equation: F_(f,s,max) = μ_s F_n"
+        },
+        {
+          "id": "2.7.B.3",
+          "description": "The coefficient of static friction is typically greater than the coefficient of kinetic friction for a given pair of surfaces."
+        },
+        {
+          "id": "2.8.A.1",
+          "description": "An ideal spring has negligible mass and exerts a force that is proportional to the change in its length as measured from its relaxed length."
+        },
+        {
+          "id": "2.8.A.2",
+          "description": "The magnitude of the force exerted by an ideal spring on an object is given by Hooke’s law: |F⃗_s| = |k Δx⃗|."
+        },
+        {
+          "id": "2.8.A.3",
+          "description": "The force exerted on an object by a spring is always directed toward the equilibrium position of the object–spring system."
+        },
+        {
+          "id": "2.9.A.1",
+          "description": "Centripetal acceleration is the component of an object’s acceleration directed toward the center of the object’s circular path."
+        },
+        {
+          "id": "2.9.A.1.i",
+          "description": "The magnitude of centripetal acceleration for an object moving in a circular path is the ratio of the object’s tangential speed squared to the radius of the circular path. Relevant equation: a_c = v² / r"
+        },
+        {
+          "id": "2.9.A.1.ii",
+          "description": "Centripetal acceleration is directed toward the center of an object’s circular path."
+        },
+        {
+          "id": "2.9.A.2",
+          "description": "Centripetal acceleration can result from a single force, more than one force, or components of forces exerted on an object in circular motion."
+        },
+        {
+          "id": "2.9.A.2.i",
+          "description": "At the top of a vertical, circular loop, an object requires a minimum speed to maintain circular motion. At this point, and with this minimum speed, the gravitational force is the only force that causes the centripetal acceleration. Derived equation: v = √(gr)"
+        },
+        {
+          "id": "2.9.A.2.ii",
+          "description": "Components of the static friction force and the normal force can contribute to the net force producing centripetal acceleration of an object traveling in a circle on a banked surface."
+        },
+        {
+          "id": "2.9.A.2.iii",
+          "description": "A component of tension contributes to the net force producing centripetal acceleration experienced by a conical pendulum."
+        },
+        {
+          "id": "2.9.A.3",
+          "description": "Tangential acceleration is the rate at which an object’s speed changes and is directed tangent to the object’s circular path."
+        },
+        {
+          "id": "2.9.A.4",
+          "description": "The net acceleration of an object moving in a circle is the vector sum of the centripetal acceleration and tangential acceleration."
+        },
+        {
+          "id": "2.9.A.5",
+          "description": "The revolution of an object traveling in a circular path at a constant speed (uniform circular motion) can be described using period and frequency."
+        },
+        {
+          "id": "2.9.A.5.i",
+          "description": "The time to complete one full circular path, one full rotation, or a full cycle of oscillatory motion is defined as period, T."
+        },
+        {
+          "id": "2.9.A.5.ii",
+          "description": "The rate at which an object is completing revolutions is defined as frequency, f. Relevant equation: T = 1 / f"
+        },
+        {
+          "id": "2.9.A.5.iii",
+          "description": "For an object traveling at a constant speed in a circular path, the period is given by the derived equation T = 2πr / v."
+        },
+        {
+          "id": "2.9.B.1",
+          "description": "For a satellite in circular orbit around a central body, the satellite’s centripetal acceleration is caused only by gravitational attraction. The period and radius of the circular orbit are related to the mass of the central body. Derived equation: T² = (4π² / GM) R³"
+        }
+      ]
+    },
+    {
+      "name": "Unit 3: Work, Energy, and Power",
+      "essentialKnowledge": [
+        {
+          "id": "3.1.A.1",
+          "description": "An object’s translational kinetic energy is given by the equation K = (1/2)mv²."
+        },
+        {
+          "id": "3.1.A.2",
+          "description": "Translational kinetic energy is a scalar quantity."
+        },
+        {
+          "id": "3.1.A.3",
+          "description": "Different observers may measure different values of the translational kinetic energy of an object, depending on the observer’s frame of reference."
+        },
+        {
+          "id": "3.2.A.1",
+          "description": "Work is the amount of energy transferred into or out of a system by a force exerted on that system over a distance."
+        },
+        {
+          "id": "3.2.A.1.i",
+          "description": "The work done by a conservative force exerted on a system is path-independent and only depends on the initial and final configurations of that system."
+        },
+        {
+          "id": "3.2.A.1.ii",
+          "description": "The work done by a conservative force on a system—or the change in the potential energy of the system—will be zero if the system returns to its initial configuration."
+        },
+        {
+          "id": "3.2.A.1.iii",
+          "description": "Potential energies are associated only with conservative forces."
+        },
+        {
+          "id": "3.2.A.1.iv",
+          "description": "The work done by a nonconservative force is path-dependent."
+        },
+        {
+          "id": "3.2.A.1.v",
+          "description": "Examples of nonconservative forces are friction and air resistance."
+        },
+        {
+          "id": "3.2.A.2",
+          "description": "Work is a scalar quantity that may be positive, negative, or zero."
+        },
+        {
+          "id": "3.2.A.3",
+          "description": "The amount of work done on a system by a constant force is related to the components of that force and the displacement of the point at which that force is exerted."
+        },
+        {
+          "id": "3.2.A.3.i",
+          "description": "Only the component of the force exerted on a system that is parallel to the displacement of the point of application of the force will change the system’s total energy. Relevant equation: W = F_∥ d = F d cos θ"
+        },
+        {
+          "id": "3.2.A.3.ii",
+          "description": "The component of the force exerted on a system perpendicular to the direction of the displacement of the system’s center of mass can change the direction of the system’s motion without changing the system’s kinetic energy."
+        },
+        {
+          "id": "3.2.A.4",
+          "description": "The work-energy theorem states that the change in an object’s kinetic energy is equal to the sum of the work (net work) being done by all forces exerted on the object. Relevant equation: ΔK = ΣW_i = ΣF_(∥,i) d_i"
+        },
+        {
+          "id": "3.2.A.4.i",
+          "description": "An external force may change the configuration of a system. The component of the external force parallel to the displacement times the displacement of the point of application of the force gives the change in kinetic energy of the system."
+        },
+        {
+          "id": "3.2.A.4.ii",
+          "description": "If the system’s center of mass and the point of application of the force move the same distance when a force is exerted on a system, then the system may be modeled as an object, and only the system’s kinetic energy can change."
+        },
+        {
+          "id": "3.2.A.4.iii",
+          "description": "The energy dissipated by friction is typically equated to the force of friction times the length of the path over which the force is exerted: ΔE_mech = F_f d cos θ."
+        },
+        {
+          "id": "3.2.A.5",
+          "description": "Work is equal to the area under the curve of a graph of F_∥ as a function of displacement."
+        },
+        {
+          "id": "3.3.A.1",
+          "description": "A system composed of two or more objects has potential energy if the objects within that system only interact with each other through conservative forces."
+        },
+        {
+          "id": "3.3.A.2",
+          "description": "Potential energy is a scalar quantity associated with the position of objects within a system."
+        },
+        {
+          "id": "3.3.A.3",
+          "description": "The definition of zero potential energy for a given system is a decision made by the observer considering the situation to simplify or otherwise assist in analysis."
+        },
+        {
+          "id": "3.3.A.4",
+          "description": "The potential energy of common physical systems can be described using the physical properties of that system."
+        },
+        {
+          "id": "3.3.A.4.i",
+          "description": "The elastic potential energy of an ideal spring is given by the following equation, where Δx is the distance the spring has been stretched or compressed from its equilibrium length. Relevant equation: U_s = (1/2)k(Δx)²"
+        },
+        {
+          "id": "3.3.A.4.ii",
+          "description": "The general form for the gravitational potential energy of a system consisting of two approximately spherical distributions of mass (e.g., moons, planets, or stars) is given by the equation U_g = −G m₁ m₂ / r."
+        },
+        {
+          "id": "3.3.A.4.iii",
+          "description": "Because the gravitational field near the surface of a planet is nearly constant, the change in gravitational potential energy in a system consisting of an object with mass m and a planet with gravitational field of magnitude g when the object is near the surface of the planet may be approximated by the equation ΔU_g = mg Δy."
+        },
+        {
+          "id": "3.3.A.5",
+          "description": "The total potential energy of a system containing more than two objects is the sum of the potential energy of each pair of objects within the system."
+        },
+        {
+          "id": "3.4.A.1",
+          "description": "A system composed of only a single object can only have kinetic energy."
+        },
+        {
+          "id": "3.4.A.2",
+          "description": "A system that contains objects that interact via conservative forces or that can change its shape reversibly may have both kinetic and potential energies."
+        },
+        {
+          "id": "3.4.B.1",
+          "description": "Mechanical energy is the sum of a system’s kinetic and potential energies."
+        },
+        {
+          "id": "3.4.B.2",
+          "description": "Any change to a type of energy within a system must be balanced by an equivalent change of other types of energies within the system or by a transfer of energy between the system and its surroundings."
+        },
+        {
+          "id": "3.4.B.3",
+          "description": "A system may be selected so that the total energy of that system is constant."
+        },
+        {
+          "id": "3.4.B.4",
+          "description": "If the total energy of a system changes, that change will be equivalent to the energy transferred into or out of the system."
+        },
+        {
+          "id": "3.4.C.1",
+          "description": "Energy is conserved in all interactions."
+        },
+        {
+          "id": "3.4.C.2",
+          "description": "If the work done on a selected system is zero and there are no nonconservative interactions within the system, the total mechanical energy of the system is constant."
+        },
+        {
+          "id": "3.4.C.3",
+          "description": "If the work done on a selected system is nonzero, energy is transferred between the system and the environment."
+        },
+        {
+          "id": "3.5.A.1",
+          "description": "Power is the rate at which energy changes with respect to time, either by transfer into or out of a system or by conversion from one type to another within a system."
+        },
+        {
+          "id": "3.5.A.2",
+          "description": "Average power is the amount of energy being transferred or converted, divided by the time it took for that transfer or conversion to occur. Relevant equation: P_avg = ΔE / Δt"
+        },
+        {
+          "id": "3.5.A.3",
+          "description": "Because work is the change in energy of an object or system due to a force, average power is the total work done, divided by the time during which that work was done. Relevant equation: P_avg = W / Δt"
+        },
+        {
+          "id": "3.5.A.4",
+          "description": "The instantaneous power delivered to an object by the component of a constant force parallel to the object’s velocity can be described with the derived equation P_inst = F_∥ v = F v cos θ."
+        }
+      ]
+    },
+    {
+      "name": "Unit 4: Linear Momentum",
+      "essentialKnowledge": [
+        {
+          "id": "4.1.A.1",
+          "description": "Linear momentum is defined by the equation p⃗ = m v⃗."
+        },
+        {
+          "id": "4.1.A.2",
+          "description": "Momentum is a vector quantity and has the same direction as the velocity."
+        },
+        {
+          "id": "4.1.A.3",
+          "description": "Momentum can be used to analyze collisions and explosions."
+        },
+        {
+          "id": "4.1.A.3.i",
+          "description": "A collision is a model for an interaction where the forces exerted between the involved objects in the system are much larger than the net external force exerted on those objects during the interaction."
+        },
+        {
+          "id": "4.1.A.3.ii",
+          "description": "As only the initial and final states of a collision are analyzed, the object model may be used to analyze collisions."
+        },
+        {
+          "id": "4.1.A.3.iii",
+          "description": "An explosion is a model for an interaction in which forces internal to the system move objects within that system apart."
+        },
+        {
+          "id": "4.2.A.1",
+          "description": "The rate of change of momentum is equal to the net external force exerted on an object or system. Relevant equation: F⃗_net = Δp⃗ / Δt"
+        },
+        {
+          "id": "4.2.A.2",
+          "description": "Impulse is defined as the product of the average force exerted on a system and the time interval during which that force is exerted on the system. Relevant equation: J⃗ = F⃗_avg Δt"
+        },
+        {
+          "id": "4.2.A.3",
+          "description": "Impulse is a vector quantity and has the same direction as the net force exerted on the system."
+        },
+        {
+          "id": "4.2.A.4",
+          "description": "The impulse delivered to a system by a net external force is equal to the area under the curve of a graph of the net external force exerted on the system as a function of time."
+        },
+        {
+          "id": "4.2.A.5",
+          "description": "The net external force exerted on a system is equal to the slope of a graph of the momentum of the system as a function of time."
+        },
+        {
+          "id": "4.2.B.1",
+          "description": "Change in momentum is the difference between a system’s final momentum and its initial momentum. Relevant equation: Δp⃗ = p⃗ − p⃗₀"
+        },
+        {
+          "id": "4.2.B.2",
+          "description": "The impulse–momentum theorem relates the impulse exerted on a system and the system’s change in momentum. Relevant equation: J⃗ = F⃗_avg Δt = Δp⃗"
+        },
+        {
+          "id": "4.2.B.3",
+          "description": "Newton’s second law of motion is a direct result of the impulse–momentum theorem applied to systems with constant mass. Relevant equation: F⃗_net = Δp⃗ / Δt = m Δv⃗ / Δt = m a⃗"
+        },
+        {
+          "id": "4.3.A.1",
+          "description": "A collection of objects with individual momenta can be described as one system with one center-of-mass velocity."
+        },
+        {
+          "id": "4.3.A.1.i",
+          "description": "For a collection of objects, the velocity of a system’s center of mass can be calculated using the equation v⃗_cm = Σ(m_i v⃗_i) / Σm_i."
+        },
+        {
+          "id": "4.3.A.1.ii",
+          "description": "The velocity of a system’s center of mass is constant in the absence of a net external force."
+        },
+        {
+          "id": "4.3.A.2",
+          "description": "The total momentum of a system is the sum of the momenta of the system’s constituent parts."
+        },
+        {
+          "id": "4.3.A.3",
+          "description": "In the absence of net external forces, any change to the momentum of an object within a system must be balanced by an equivalent and opposite change of momentum elsewhere within the system. Any change to the momentum of a system is due to a transfer of momentum between the system and its surroundings."
+        },
+        {
+          "id": "4.3.A.3.i",
+          "description": "The impulse exerted by one object on a second object is equal and opposite to the impulse exerted by the second object on the first. This is a direct result of Newton’s third law."
+        },
+        {
+          "id": "4.3.A.3.ii",
+          "description": "A system may be selected so that the total momentum of that system is constant."
+        },
+        {
+          "id": "4.3.A.3.iii",
+          "description": "If the total momentum of a system changes, that change will be equivalent to the impulse exerted on the system. Relevant equation: J⃗ = Δp⃗"
+        },
+        {
+          "id": "4.3.A.4",
+          "description": "Correct application of conservation of momentum can be used to determine the velocity of a system immediately before and immediately after collisions or explosions."
+        },
+        {
+          "id": "4.3.B.1",
+          "description": "Momentum is conserved in all interactions."
+        },
+        {
+          "id": "4.3.B.2",
+          "description": "If the net external force on the selected system is zero, the total momentum of the system is constant."
+        },
+        {
+          "id": "4.3.B.3",
+          "description": "If the net external force on the selected system is nonzero, momentum is transferred between the system and the environment."
+        },
+        {
+          "id": "4.4.A.1",
+          "description": "An elastic collision between objects is one in which the initial kinetic energy of the system is equal to the final kinetic energy of the system."
+        },
+        {
+          "id": "4.4.A.2",
+          "description": "In an elastic collision, the final kinetic energies of each of the objects within the system may be different from their initial kinetic energies."
+        },
+        {
+          "id": "4.4.A.3",
+          "description": "An inelastic collision between objects is one in which the total kinetic energy of the system decreases."
+        },
+        {
+          "id": "4.4.A.4",
+          "description": "In an inelastic collision, some of the initial kinetic energy is not restored to kinetic energy but is transformed by nonconservative forces into other forms of energy."
+        },
+        {
+          "id": "4.4.A.5",
+          "description": "In a perfectly inelastic collision, the objects stick together and move with the same velocity after the collision."
+        }
+      ]
+    },
+    {
+      "name": "Unit 5: Torque and Rotational Dynamics",
+      "essentialKnowledge": [
+        {
+          "id": "5.1.A.1",
+          "description": "Angular displacement is the measurement of the angle, in radians, through which a point on a rigid system rotates about a specified axis. Relevant equation: Δθ = θ − θ₀"
+        },
+        {
+          "id": "5.1.A.1.i",
+          "description": "A rigid system is one that holds its shape but in which different points on the system move in different directions during rotation. A rigid system cannot be modeled as an object."
+        },
+        {
+          "id": "5.1.A.1.ii",
+          "description": "One direction of angular displacement about an axis of rotation—clockwise or counterclockwise—is typically indicated as mathematically positive, with the other direction becoming mathematically negative."
+        },
+        {
+          "id": "5.1.A.1.iii",
+          "description": "If the rotation of a system about an axis may be well described using the motion of the system’s center of mass, the system may be treated as a single object. For example, the rotation of Earth about its axis may be considered negligible when considering the revolution of Earth about the center of mass of the Earth–Sun system."
+        },
+        {
+          "id": "5.1.A.2",
+          "description": "Average angular velocity is the average rate at which angular position changes with respect to time. Relevant equation: ω_avg = Δθ / Δt"
+        },
+        {
+          "id": "5.1.A.3",
+          "description": "Average angular acceleration is the average rate at which the angular velocity changes with respect to time. Relevant equation: α_avg = Δω / Δt"
+        },
+        {
+          "id": "5.1.A.4",
+          "description": "Angular displacement, angular velocity, and angular acceleration around one axis are analogous to linear displacement, velocity, and acceleration in one dimension and demonstrate the same mathematical relationships."
+        },
+        {
+          "id": "5.1.A.4.i",
+          "description": "For constant angular acceleration, the mathematical relationships between angular displacement, angular velocity, and angular acceleration can be described with the following equations: ω = ω₀ + αt; θ = θ₀ + ω₀t + (1/2)αt²; ω² = ω₀² + 2α(θ − θ₀)."
+        },
+        {
+          "id": "5.1.A.4.ii",
+          "description": "Graphs of angular displacement, angular velocity, and angular acceleration as functions of time can be used to find the relationships between those quantities."
+        },
+        {
+          "id": "5.2.A.1",
+          "description": "For a point at a distance r from a fixed axis of rotation, the linear distance s traveled by the point as the system rotates through an angle Δθ is given by the equation Δs = r Δθ."
+        },
+        {
+          "id": "5.2.A.2",
+          "description": "Derived relationships of linear velocity and of the tangential component of acceleration to their respective angular quantities are given by the following equations: v = rω; a_T = rα."
+        },
+        {
+          "id": "5.2.A.3",
+          "description": "For a rigid system, all points within that system have the same angular velocity and angular acceleration."
+        },
+        {
+          "id": "5.3.A.1",
+          "description": "Torque results only from the force component perpendicular to the position vector from the axis of rotation to the point of application of the force."
+        },
+        {
+          "id": "5.3.A.2",
+          "description": "The lever arm is the perpendicular distance from the axis of rotation to the line of action of the exerted force."
+        },
+        {
+          "id": "5.3.B.1",
+          "description": "Torques can be described using force diagrams."
+        },
+        {
+          "id": "5.3.B.1.i",
+          "description": "Force diagrams are similar to free-body diagrams and are used to analyze the torques exerted on a rigid system."
+        },
+        {
+          "id": "5.3.B.1.ii",
+          "description": "Similar to free-body diagrams, force diagrams represent the relative magnitude and direction of the forces exerted on a rigid system. Force diagrams also depict the location at which those forces are exerted relative to the axis of rotation."
+        },
+        {
+          "id": "5.3.B.2",
+          "description": "The magnitude of the torque exerted on a rigid system by a force is described by the following equation, where θ is the angle between the force vector and the position vector from the axis of rotation to the point of application of the force: τ = r F sin θ = r_⊥ F."
+        },
+        {
+          "id": "5.4.A.1",
+          "description": "Rotational inertia measures a rigid system’s resistance to changes in rotation and is related to the mass of the system and the distribution of that mass relative to the axis of rotation."
+        },
+        {
+          "id": "5.4.A.2",
+          "description": "The rotational inertia of an object rotating a perpendicular distance r from an axis is described by the equation I = m r²."
+        },
+        {
+          "id": "5.4.A.3",
+          "description": "The total rotational inertia of a collection of objects about an axis is the sum of the rotational inertias of each object about that axis: I_total = ΣI_i = Σ(m_i r_i²)."
+        },
+        {
+          "id": "5.4.B.1",
+          "description": "A rigid system’s rotational inertia in a given plane is at a minimum when the rotational axis passes through the system’s center of mass."
+        },
+        {
+          "id": "5.4.B.2",
+          "description": "The parallel axis theorem uses the following equation to relate the rotational inertia of a rigid system about any axis that is parallel to an axis through its center of mass: I' = I_cm + M d²."
+        },
+        {
+          "id": "5.5.A.1",
+          "description": "A system may exhibit rotational equilibrium (constant angular velocity) without being in translational equilibrium, and vice versa."
+        },
+        {
+          "id": "5.5.A.1.i",
+          "description": "Free-body and force diagrams describe the nature of the forces and torques exerted on an object or rigid system."
+        },
+        {
+          "id": "5.5.A.1.ii",
+          "description": "Rotational equilibrium is a configuration of torques such that the net torque exerted on the system is zero. Relevant equation: Στ_i = 0"
+        },
+        {
+          "id": "5.5.A.1.iii",
+          "description": "The rotational analog of Newton’s first law is that a system will have a constant angular velocity only if the net torque exerted on the system is zero."
+        },
+        {
+          "id": "5.5.A.2",
+          "description": "A rotational corollary to Newton’s second law states that if the torques exerted on a rigid system are not balanced, the system’s angular velocity must be changing."
+        },
+        {
+          "id": "5.6.A.1",
+          "description": "Angular velocity changes when the net torque exerted on the object or system is not equal to zero."
+        },
+        {
+          "id": "5.6.A.2",
+          "description": "The rate at which the angular velocity of a rigid system changes is directly proportional to the net torque exerted on the rigid system and is in the same direction. The angular acceleration of the rigid system is inversely proportional to the rotational inertia of the rigid system. Relevant equation: α_sys = Στ / I_sys = τ_net / I_sys"
+        },
+        {
+          "id": "5.6.A.3",
+          "description": "To fully describe a rotating rigid system, linear and rotational analyses may need to be performed independently."
+        }
+      ]
+    },
+    {
+      "name": "Unit 6: Energy and Momentum of Rotating Systems",
+      "essentialKnowledge": [
+        {
+          "id": "6.1.A.1",
+          "description": "The rotational kinetic energy of an object or rigid system is related to the rotational inertia and angular velocity of the rigid system and is given by the equation K_rot = (1/2)Iω²."
+        },
+        {
+          "id": "6.1.A.1.i",
+          "description": "The rotational inertia of an object about a fixed axis can be used to show that the rotational kinetic energy of that object is equivalent to its translational kinetic energy, which is its total kinetic energy."
+        },
+        {
+          "id": "6.1.A.1.ii",
+          "description": "The total kinetic energy of a rigid system is the sum of its rotational kinetic energy due to its rotation about its center of mass and the translational kinetic energy due to the linear motion of its center of mass."
+        },
+        {
+          "id": "6.1.A.2",
+          "description": "A rigid system can have rotational kinetic energy while its center of mass is at rest due to the individual points within the rigid system having linear speed and, therefore, kinetic energy."
+        },
+        {
+          "id": "6.1.A.3",
+          "description": "Rotational kinetic energy is a scalar quantity."
+        },
+        {
+          "id": "6.2.A.1",
+          "description": "A torque can transfer energy into or out of an object or rigid system if the torque is exerted over an angular displacement."
+        },
+        {
+          "id": "6.2.A.2",
+          "description": "The amount of work done on a rigid system by a torque is related to the magnitude of that torque and the angular displacement through which the rigid system rotates during the interval in which that torque is exerted. Relevant equation: W = τ Δθ"
+        },
+        {
+          "id": "6.2.A.3",
+          "description": "Work done on a rigid system by a given torque can be found from the area under the curve of a graph of torque as a function of angular position."
+        },
+        {
+          "id": "6.3.A.1",
+          "description": "The magnitude of the angular momentum of a rigid system about a specific axis can be described with the equation L = Iω."
+        },
+        {
+          "id": "6.3.A.2",
+          "description": "The magnitude of the angular momentum of an object about a given point is L = r m v sin θ = r_⊥ m v."
+        },
+        {
+          "id": "6.3.A.2.i",
+          "description": "The selection of the axis about which an object is considered to rotate influences the determination of the angular momentum of that object."
+        },
+        {
+          "id": "6.3.A.2.ii",
+          "description": "The measured angular momentum of an object traveling in a straight line depends on the distance between the reference point and the object, the mass of the object, the speed of the object, and the angle between the radial distance and the velocity of the object."
+        },
+        {
+          "id": "6.3.B.1",
+          "description": "Angular impulse is defined as the product of the torque exerted on an object or rigid system and the time interval during which the torque is exerted. Relevant equation: angular impulse = τ Δt"
+        },
+        {
+          "id": "6.3.B.2",
+          "description": "Angular impulse has the same direction as the torque exerted on the object or system."
+        },
+        {
+          "id": "6.3.B.3",
+          "description": "The angular impulse delivered to an object or rigid system by a torque can be found from the area under the curve of a graph of the torque as a function of time."
+        },
+        {
+          "id": "6.3.C.1",
+          "description": "The magnitude of the change in angular momentum can be described by comparing the magnitudes of the final and initial angular momenta of the object or rigid system: ΔL = L − L₀."
+        },
+        {
+          "id": "6.3.C.2",
+          "description": "A rotational form of the impulse–momentum theorem relates the angular impulse delivered to an object or rigid system and the change in angular momentum of that object or rigid system."
+        },
+        {
+          "id": "6.3.C.2.i",
+          "description": "The angular impulse exerted on an object or rigid system is equal to the change in angular momentum of that object or rigid system. Relevant equation: ΔL = τ Δt"
+        },
+        {
+          "id": "6.3.C.2.ii",
+          "description": "The rotational form of the impulse–momentum theorem is a direct result of the rotational form of Newton’s second law of motion for cases in which rotational inertia is constant: τ_net = ΔL / Δt = I Δω / Δt = Iα."
+        },
+        {
+          "id": "6.3.C.3",
+          "description": "The net torque exerted on an object is equal to the slope of the graph of the angular momentum of an object as a function of time."
+        },
+        {
+          "id": "6.3.C.4",
+          "description": "The angular impulse delivered to an object is equal to the area under the curve of a graph of the net external torque exerted on an object as a function of time."
+        },
+        {
+          "id": "6.4.A.1",
+          "description": "The total angular momentum of a system about a rotational axis is the sum of the angular momenta of the system’s constituent parts about that axis."
+        },
+        {
+          "id": "6.4.A.2",
+          "description": "Any change to a system’s angular momentum must be due to an interaction between the system and its surroundings."
+        },
+        {
+          "id": "6.4.A.2.i",
+          "description": "The angular impulse exerted by one object or system on a second object or system is equal and opposite to the angular impulse exerted by the second object or system on the first. This is a direct result of Newton’s third law."
+        },
+        {
+          "id": "6.4.A.2.ii",
+          "description": "A system may be selected so that the total angular momentum of that system is constant."
+        },
+        {
+          "id": "6.4.A.2.iii",
+          "description": "The angular speed of a nonrigid system may change without the angular momentum of the system changing if the system changes shape by moving mass closer to or further from the rotational axis."
+        },
+        {
+          "id": "6.4.A.2.iv",
+          "description": "If the total angular momentum of a system changes, that change will be equivalent to the angular impulse exerted on the system."
+        },
+        {
+          "id": "6.4.B.1",
+          "description": "Angular momentum is conserved in all interactions."
+        },
+        {
+          "id": "6.4.B.2",
+          "description": "If the net external torque exerted on a selected object or rigid system is zero, the total angular momentum of that system is constant."
+        },
+        {
+          "id": "6.4.B.3",
+          "description": "If the net external torque exerted on a selected object or rigid system is nonzero, angular momentum is transferred between the system and the environment."
+        },
+        {
+          "id": "6.5.A.1",
+          "description": "The total kinetic energy of a system is the sum of the system’s translational and rotational kinetic energies. Relevant equation: K_tot = K_trans + K_rot"
+        },
+        {
+          "id": "6.5.B.1",
+          "description": "While rolling without slipping, the translational motion of a system’s center of mass is related to the rotational motion of the system itself with the equations: Δx_cm = r Δθ; v_cm = rω; a_cm = rα."
+        },
+        {
+          "id": "6.5.B.2",
+          "description": "For ideal cases, rolling without slipping implies that the frictional force does not dissipate any energy from the rolling system."
+        },
+        {
+          "id": "6.5.C.1",
+          "description": "When slipping, the motion of a system’s center of mass and the system’s rotational motion cannot be directly related."
+        },
+        {
+          "id": "6.5.C.2",
+          "description": "When a rotating system is slipping relative to another surface, the point of application of the force of kinetic friction exerted on the system moves with respect to the surface, so the force of kinetic friction will dissipate energy from the system."
+        },
+        {
+          "id": "6.6.A.1",
+          "description": "In a system consisting only of a massive central object and an orbiting satellite with mass that is negligible in comparison to the central object’s mass, the motion of the central object itself is negligible."
+        },
+        {
+          "id": "6.6.A.2",
+          "description": "The motion of satellites in orbits is constrained by conservation laws."
+        },
+        {
+          "id": "6.6.A.2.i",
+          "description": "In circular orbits, the system’s total mechanical energy, the system’s gravitational potential energy, and the satellite’s angular momentum and kinetic energy are constant."
+        },
+        {
+          "id": "6.6.A.2.ii",
+          "description": "In elliptical orbits, the system’s total mechanical energy and the satellite’s angular momentum are constant, but the system’s gravitational potential energy and the satellite’s kinetic energy can each change."
+        },
+        {
+          "id": "6.6.A.2.iii",
+          "description": "The gravitational potential energy of a system consisting of a satellite and a massive central object is defined to be zero when the satellite is an infinite distance from the central object. Relevant equation: U_g = −G m₁ m₂ / r"
+        },
+        {
+          "id": "6.6.A.3",
+          "description": "The escape velocity of a satellite is the satellite’s velocity such that the mechanical energy of the satellite–central-object system is equal to zero."
+        },
+        {
+          "id": "6.6.A.3.i",
+          "description": "When the only force exerted on a satellite is gravity from a central object, a satellite that reaches escape velocity will move away from the central body until its speed reaches zero at an infinite distance from the central body."
+        },
+        {
+          "id": "6.6.A.3.ii",
+          "description": "The escape velocity of a satellite from a central body of mass M can be derived using conservation of energy laws. Derived equation: v_esc = √(2GM / r)"
+        }
+      ]
+    },
+    {
+      "name": "Unit 7: Oscillations",
+      "essentialKnowledge": [
+        {
+          "id": "7.1.A.1",
+          "description": "Simple harmonic motion is a special case of periodic motion."
+        },
+        {
+          "id": "7.1.A.2",
+          "description": "SHM results when the magnitude of the restoring force exerted on an object is proportional to that object’s displacement from its equilibrium position. Derived equation: m a_x = −k x"
+        },
+        {
+          "id": "7.1.A.2.i",
+          "description": "A restoring force is a force that is exerted in a direction opposite to the object’s displacement from an equilibrium position."
+        },
+        {
+          "id": "7.1.A.2.ii",
+          "description": "An equilibrium position is a location at which the net force exerted on an object or system is zero."
+        },
+        {
+          "id": "7.1.A.2.iii",
+          "description": "The motion of a pendulum with a small angular displacement can be modeled as simple harmonic motion because the restoring torque is proportional to the angular displacement."
+        },
+        {
+          "id": "7.2.A.1",
+          "description": "The period of SHM is related to the frequency f of the object’s motion by the following equation: T = 1 / f."
+        },
+        {
+          "id": "7.2.A.1.i",
+          "description": "The period of an object–ideal-spring oscillator is given by the equation T_s = 2π√(m / k)."
+        },
+        {
+          "id": "7.2.A.1.ii",
+          "description": "The period of a simple pendulum displaced by a small angle is given by the equation T_p = 2π√(ℓ / g)."
+        },
+        {
+          "id": "7.3.A.1",
+          "description": "For an object exhibiting SHM, the displacement of that object measured from its equilibrium position can be represented by the equations x = A cos(2πft) or x = A sin(2πft)."
+        },
+        {
+          "id": "7.3.A.1.i",
+          "description": "Minima, maxima, and zeros of displacement, velocity, and acceleration are features of harmonic motion."
+        },
+        {
+          "id": "7.3.A.1.ii",
+          "description": "Recognizing the positions or times at which the displacement, velocity, and acceleration for SHM have extrema or zeros can help in qualitatively describing the behavior of the motion."
+        },
+        {
+          "id": "7.3.A.2",
+          "description": "Changing the amplitude of a system exhibiting SHM will not change the period of that system."
+        },
+        {
+          "id": "7.3.A.3",
+          "description": "Properties of SHM can be determined and analyzed using graphical representations."
+        },
+        {
+          "id": "7.4.A.1",
+          "description": "The total energy of a system exhibiting SHM is the sum of the system’s kinetic and potential energies. Relevant equation: E_total = U + K"
+        },
+        {
+          "id": "7.4.A.2",
+          "description": "Conservation of energy indicates that the total energy of a system exhibiting SHM is constant."
+        },
+        {
+          "id": "7.4.A.3",
+          "description": "The kinetic energy of a system exhibiting SHM is at a maximum when the system’s potential energy is at a minimum."
+        },
+        {
+          "id": "7.4.A.4",
+          "description": "The potential energy of a system exhibiting SHM is at a maximum when the system’s kinetic energy is at a minimum."
+        },
+        {
+          "id": "7.4.A.4.i",
+          "description": "The minimum kinetic energy of a system exhibiting SHM is zero."
+        },
+        {
+          "id": "7.4.A.4.ii",
+          "description": "Changing the amplitude of a system exhibiting SHM will change the maximum potential energy of the system and, therefore, the total energy of the system. Relevant equation for a spring–object system: E_total = (1/2)k A²"
+        }
+      ]
+    },
+    {
+      "name": "Unit 8: Fluids",
+      "essentialKnowledge": [
+        {
+          "id": "8.1.A.1",
+          "description": "Distinguishing properties of solids, liquids, and gases stem from the varying interactions between atoms and molecules."
+        },
+        {
+          "id": "8.1.A.2",
+          "description": "A fluid is a substance that has no fixed shape."
+        },
+        {
+          "id": "8.1.A.3",
+          "description": "Fluids can be characterized by their density. Density is defined as a ratio of mass to volume. Relevant equation: ρ = m / V"
+        },
+        {
+          "id": "8.1.A.4",
+          "description": "An ideal fluid is incompressible and has no viscosity."
+        },
+        {
+          "id": "8.2.A.1",
+          "description": "Pressure is defined as the magnitude of the perpendicular force component exerted per unit area over a given surface area, as described by the equation P = F_⊥ / A."
+        },
+        {
+          "id": "8.2.A.2",
+          "description": "Pressure is a scalar quantity."
+        },
+        {
+          "id": "8.2.A.3",
+          "description": "The volume and density of a given amount of an incompressible fluid is constant regardless of the pressure exerted on that fluid."
+        },
+        {
+          "id": "8.2.B.1",
+          "description": "The pressure exerted by a fluid is the result of the entirety of the interactions between the fluid’s constituent particles and the surface with which those particles interact."
+        },
+        {
+          "id": "8.2.B.2",
+          "description": "The absolute pressure of a fluid at a given point is equal to the sum of a reference pressure P₀, such as the atmospheric pressure P_atm, and the gauge pressure P_gauge. Relevant equation: P = P₀ + ρgh"
+        },
+        {
+          "id": "8.2.B.3",
+          "description": "The gauge pressure of a vertical column of fluid is described by the equation P_gauge = ρgh."
+        },
+        {
+          "id": "8.3.A.1",
+          "description": "Newton’s laws can be used to describe the motion of particles within a fluid."
+        },
+        {
+          "id": "8.3.A.2",
+          "description": "The macroscopic behavior of a fluid is a result of the internal interactions between the fluid’s constituent particles and external forces exerted on the fluid."
+        },
+        {
+          "id": "8.3.B.1",
+          "description": "The buoyant force is a net upward force exerted on an object by a fluid."
+        },
+        {
+          "id": "8.3.B.2",
+          "description": "The buoyant force exerted on an object by a fluid is a result of the collective forces exerted on the object by the particles making up the fluid."
+        },
+        {
+          "id": "8.3.B.3",
+          "description": "The magnitude of the buoyant force exerted on an object by a fluid is equivalent to the weight of the fluid displaced by the object. Relevant equation: F_b = ρ V g"
+        },
+        {
+          "id": "8.4.A.1",
+          "description": "A difference in pressure between two locations causes a fluid to flow."
+        },
+        {
+          "id": "8.4.A.1.i",
+          "description": "The rate at which matter enters a fluid-filled tube open at both ends must equal the rate at which matter exits the tube."
+        },
+        {
+          "id": "8.4.A.1.ii",
+          "description": "The rate at which matter flows into a location is proportional to the cross-sectional area of the flow and the speed at which the fluid flows. Derived equation: ΔV / Δt = A v"
+        },
+        {
+          "id": "8.4.A.2",
+          "description": "The continuity equation for fluid flow describes conservation of mass flow rate in incompressible fluids. Relevant equation: A₁ v₁ = A₂ v₂"
+        },
+        {
+          "id": "8.4.B.1",
+          "description": "A difference in gravitational potential energies between two locations in a fluid will result in a difference in kinetic energy and pressure between those two locations that is described by conservation laws."
+        },
+        {
+          "id": "8.4.B.2",
+          "description": "Bernoulli’s equation describes the conservation of mechanical energy in fluid flow. Relevant equation: P₁ + ρgy₁ + (1/2)ρv₁² = P₂ + ρgy₂ + (1/2)ρv₂²"
+        },
+        {
+          "id": "8.4.B.3",
+          "description": "Torricelli’s theorem relates the speed of a fluid exiting an opening to the difference in height between the opening and the top surface of the fluid and can be derived from conservation of energy principles. Derived equation: v = √(2g Δy)"
+        }
+      ]
+    }
+  ]
+}
