@@ -1,6 +1,6 @@
 # Unit 0: Vectors & Free-Body Diagrams
 
-Before writing a single equation of motion, physicists draw a **Free-Body Diagram (FBD)**. An FBD isolates one object and shows every external force acting on it as an arrow whose direction shows where the force pushes or pulls, and whose length reflects its magnitude. A labelled coordinate system is a starting point to draw a FBD. The object is assumed dimensionless. A dot is placed at the center of the coordinate system to depict the object. All force arrows radiate outward from the center of the coordinate system. 
+Before writing a single equation of motion, physicists draw a **Free-Body Diagram (FBD)**. An FBD isolates one object and shows every external force acting on it as an arrow whose direction shows where the force pushes or pulls, and whose length reflects its magnitude. A labelled coordinate system is a starting point to draw a FBD. 
 
 ## Reading & Editing an Interactive Free-Body Diagram
 
